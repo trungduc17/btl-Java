@@ -51,7 +51,7 @@ public class DashboardView extends JPanel {
                 BorderFactory.createLineBorder(new Color(220, 220, 220)),
                 new EmptyBorder(15, 15, 15, 15)));
 
-        JLabel lblTitleStats = new JLabel("Thống kê lịch đặt sân trong ngày");
+        JLabel lblTitleStats = new JLabel("Thống kê tổng quan");
         lblTitleStats.setFont(new Font("Arial", Font.BOLD, 16));
         statsPanel.add(lblTitleStats, BorderLayout.NORTH);
 

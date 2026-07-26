@@ -20,9 +20,9 @@ public class DashboardController {
         double todayRev = dao.getTodayRevenue();
         double monthRev = dao.getThisMonthRevenue();
         
-        int completed = dao.getTodayStatusCount("Hoàn thành");
-        int deposited = dao.getTodayStatusCount("Đã đặt cọc");
-        int canceled = dao.getTodayStatusCount("Hủy đặt");
+        int completed = dao.getStatusCount("Hoàn thành");
+        int deposited = dao.getStatusCount("Đã đặt cọc");
+        int canceled = dao.getStatusCount("Hủy đặt");
 
         view.updateData(todayBookings, activeFields, todayRev, monthRev, completed, deposited, canceled);
     }

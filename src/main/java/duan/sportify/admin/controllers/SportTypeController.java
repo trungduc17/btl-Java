@@ -17,7 +17,7 @@ public class SportTypeController {
         this.view = view;
         this.dao = dao;
 
-        // Tải dữ liệu ban đầu
+       
         loadData();
 
         // Gắn sự kiện từ View
